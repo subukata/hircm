@@ -1,7 +1,7 @@
 """HiRCM (hinge-weighted rough c-means): reference implementation with NumPy.
 
-S. Ubukata, M. Okimoto, A. Notsu, K. Honda, "Rough c-means from a single objective function: Uniqueness within a
-class of separable objectives and a probabilistic reading of its tolerances" (submitted for publication).
+S. Ubukata, M. Okimoto, A. Notsu, K. Honda, "Rough c-means from a single objective function: Uniqueness and a
+probabilistic reading" (submitted for publication).
 
 Rough c-means describes a cluster by its lower approximation (the objects that belong to this cluster only) and its
 boundary (the objects that it shares with another cluster).  HiRCM obtains both from one objective function with two

@@ -15,8 +15,8 @@ without labels.
 
 The method is described in the paper
 
-> S. Ubukata, M. Okimoto, A. Notsu, K. Honda, "Rough *c*-means from a single objective function: Uniqueness within
-> a class of separable objectives and a probabilistic reading of its tolerances" (submitted for publication).
+> S. Ubukata, M. Okimoto, A. Notsu, K. Honda, "Rough *c*-means from a single objective function: Uniqueness and a
+> probabilistic reading" (submitted for publication).
 
 ## Usage
 
